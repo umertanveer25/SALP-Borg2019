@@ -1,9 +1,11 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
 .venv/
 venv/
 .pytest_cache/
+uv.lock
 data/cache/
 data/shards/
 *.pkl
